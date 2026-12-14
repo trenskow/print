@@ -30,7 +30,7 @@
 		"globals": "^17.15.0"
 	},
 	"dependencies": {
-		"@trenskow/null-stream": "^0.1.30",
-		"keyd": "^2.1.86"
+		"@trenskow/null-stream": "^0.1.31",
+		"keyd": "^2.1.87"
 	}
 }
